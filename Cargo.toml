@@ -1,0 +1,23 @@
+[package]
+name = "sigmaos-whoami"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS whoami — print effective user name"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_whoami"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "whoami"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"
