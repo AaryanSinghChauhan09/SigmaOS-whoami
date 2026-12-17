@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - whoami(1)-compatible user/group identity tool
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-whoami-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
