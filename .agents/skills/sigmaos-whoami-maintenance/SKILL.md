@@ -1,6 +1,6 @@
 ---
 name: sigmaos-whoami-maintenance
-description: Maintain SigmaOS-whoami (system): whoami(1)-compatible user/group identity tool
+description: "Maintain SigmaOS-whoami (system): whoami(1)-compatible user/group identity tool"
 ---
 
 # SigmaOS-whoami Maintenance & Parity Skill
