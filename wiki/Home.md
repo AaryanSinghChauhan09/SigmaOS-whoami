@@ -4,7 +4,7 @@ whoami(1)-compatible user/group identity tool
 
 ## Overview
 
-`SigmaOS-whoami` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-whoami` — whoami(1)-compatible user/group identity tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
